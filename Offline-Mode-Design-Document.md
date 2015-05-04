@@ -16,3 +16,8 @@ and offline testing of student assignments.
 
 # Blockers:
  - Issue #273; cleanup/reorganization of frontend.js.
+
+# Status
+ - [x] Port clang over to JavaScript; test code generation.
+ - [ ] Write C Runtime Library.
+ - [ ] Write interpreter for LLVM modules in JavaScript.
